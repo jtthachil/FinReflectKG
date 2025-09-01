@@ -1,0 +1,101 @@
+# FinReflectKG Configuration
+
+# Application settings
+app:
+  name: "FinReflectKG"
+  version: "1.0.0"
+  debug: false
+  host: "0.0.0.0"
+  port: 8000
+
+# Database settings
+database:
+  sqlite:
+    url: "sqlite:///./finreflectkg.db"
+  neo4j:
+    uri: "bolt://localhost:7687"
+    user: "neo4j"
+    password: "password"
+  redis:
+    url: "redis://localhost:6379"
+
+# API Keys (set these in environment variables)
+api_keys:
+  alpha_vantage: "${ALPHA_VANTAGE_API_KEY}"
+  quandl: "${QUANDL_API_KEY}"
+
+# Data sources
+data_sources:
+  - "yfinance"
+  - "alpha_vantage"
+  - "csv"
+
+# Graph settings
+graph:
+  max_size: 10000
+  cache_ttl: 3600
+  default_entity_types:
+    - "company"
+    - "stock"
+    - "person"
+    - "institution"
+
+# Analytics settings
+analytics:
+  centrality_types:
+    - "betweenness"
+    - "closeness"
+    - "eigenvector"
+    - "degree"
+    - "pagerank"
+  community_algorithms:
+    - "louvain"
+    - "girvan_newman"
+    - "label_propagation"
+  risk_analysis:
+    enabled: true
+    threshold: 0.95
+
+# Security settings
+security:
+  secret_key: "${SECRET_KEY}"
+  algorithm: "HS256"
+  access_token_expire_minutes: 30
+
+# Logging settings
+logging:
+  level: "INFO"
+  file: "logs/finreflectkg.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# File paths
+paths:
+  data_dir: "data"
+  cache_dir: "cache"
+  models_dir: "models"
+  logs_dir: "logs"
+
+# YFinance settings
+yfinance:
+  default_symbols:
+    - "AAPL"
+    - "GOOGL"
+    - "MSFT"
+    - "AMZN"
+    - "TSLA"
+  update_interval: 3600  # seconds
+
+# Alpha Vantage settings
+alpha_vantage:
+  base_url: "https://www.alphavantage.co/query"
+  rate_limit: 5  # requests per minute
+  default_symbols:
+    - "AAPL"
+    - "GOOGL"
+    - "MSFT"
+
+# CSV ingestion settings
+csv:
+  default_delimiter: ","
+  default_encoding: "utf-8"
+  max_file_size: 10485760  # 10MB

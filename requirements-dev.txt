@@ -1,0 +1,106 @@
+# Development Dependencies for FinReflectKG
+# Install with: pip install -r requirements-dev.txt
+
+# Testing Framework
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-xdist==3.3.1
+pytest-benchmark==4.0.0
+pytest-html==4.1.1
+pytest-json-report==1.5.0
+
+# Code Quality
+flake8==6.1.0
+black==23.11.0
+isort==5.12.0
+mypy==1.7.1
+bandit==1.7.5
+safety==2.3.5
+
+# Type Checking
+types-requests==2.31.0.10
+types-PyYAML==6.0.12.12
+types-psutil==5.9.5.14
+
+# Documentation
+sphinx==7.2.6
+sphinx-rtd-theme==1.3.0
+myst-parser==2.0.0
+
+# Development Tools
+pre-commit==3.5.0
+tox==4.11.4
+coverage==7.3.2
+codecov==2.1.13
+
+# Performance Testing
+locust==2.17.0
+memory-profiler==0.61.0
+psutil==5.9.6
+
+# Debugging
+ipdb==0.13.13
+ipython==8.17.2
+
+# HTTP Testing
+httpx==0.25.2
+responses==0.24.1
+
+# Mocking
+factory-boy==3.3.0
+faker==20.1.0
+
+# Database Testing
+pytest-postgresql==4.1.5
+pytest-redis==4.0.2
+
+# API Testing
+pytest-fastapi==0.0.11
+pytest-asgi==0.6.0
+
+# Jupyter for Development
+jupyter==1.0.0
+ipykernel==6.26.0
+
+# Development Utilities
+watchdog==3.0.0
+click==8.1.7
+rich==13.7.0
+tqdm==4.66.1
+
+# Code Generation
+cookiecutter==2.5.0
+jinja2==3.1.2
+
+# Git Hooks
+pre-commit-hooks==4.5.0
+
+# Security
+bandit[toml]==1.7.5
+safety==2.3.5
+
+# Performance Profiling
+py-spy==0.3.14
+pyinstrument==4.6.1
+
+# Memory Profiling
+memory-profiler==0.61.0
+psutil==5.9.6
+
+# Load Testing
+locust==2.17.0
+
+# Code Coverage
+coverage==7.3.2
+codecov==2.1.13
+
+# Documentation Generation
+sphinx==7.2.6
+sphinx-rtd-theme==1.3.0
+myst-parser==2.0.0
+sphinx-autodoc-typehints==1.25.0
+
+# Development Server
+watchdog==3.0.0
